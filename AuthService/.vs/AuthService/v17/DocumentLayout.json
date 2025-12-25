@@ -1,0 +1,221 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\backend_\u043D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0430.\u0432._\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\backend_\u043D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0430.\u0432._\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\backend_\u043D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0430.\u0432._\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\authservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|solutionrelative:authservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\backend_\u043D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0430.\u0432._\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|solutionrelative:data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\backend_\u043D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0430.\u0432._\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\messaging\\rabbitpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|solutionrelative:messaging\\rabbitpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\backend_\u043D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0430.\u0432._\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\models\\userregisteredevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|solutionrelative:models\\userregisteredevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\backend_\u043D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0430.\u0432._\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\backend_\u043D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0430.\u0432._\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|solutionrelative:services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\backend_\u043D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0430.\u0432._\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\models\\userloggedinevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|solutionrelative:models\\userloggedinevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\backend_\u043D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0430.\u0432._\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\models\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|solutionrelative:models\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\backend_\u043D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0430.\u0432._\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|solutionrelative:models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\backend_\u043D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0430.\u0432._\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34825F72-D1D7-409D-AF44-F91BC7CF8156}|AuthService.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthService.csproj",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\AuthService.csproj",
+              "RelativeDocumentMoniker": "AuthService.csproj",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\AuthService.csproj",
+              "RelativeToolTip": "AuthService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-23T16:22:51.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RabbitPublisher.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Messaging\\RabbitPublisher.cs",
+              "RelativeDocumentMoniker": "Messaging\\RabbitPublisher.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Messaging\\RabbitPublisher.cs",
+              "RelativeToolTip": "Messaging\\RabbitPublisher.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:44:35.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserLoggedInEvent.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Models\\UserLoggedInEvent.cs",
+              "RelativeDocumentMoniker": "Models\\UserLoggedInEvent.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Models\\UserLoggedInEvent.cs",
+              "RelativeToolTip": "Models\\UserLoggedInEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:44:00.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserRegisteredEvent.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Models\\UserRegisteredEvent.cs",
+              "RelativeDocumentMoniker": "Models\\UserRegisteredEvent.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Models\\UserRegisteredEvent.cs",
+              "RelativeToolTip": "Models\\UserRegisteredEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:42:11.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-23T13:13:50.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "Models\\LoginRequest.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T12:45:45.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Models\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "Models\\RegisterRequest.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Models\\RegisterRequest.cs",
+              "RelativeToolTip": "Models\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T12:45:05.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T06:39:10.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "Services\\JwtService.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Services\\JwtService.cs",
+              "RelativeToolTip": "Services\\JwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T06:38:16.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T06:37:48.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthDbContext.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Data\\AuthDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AuthDbContext.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Data\\AuthDbContext.cs",
+              "RelativeToolTip": "Data\\AuthDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T06:36:56.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\BackEnd_\u041D\u0430\u0433\u043E\u0440\u043D\u043E\u0432_\u0410.\u0412._\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T06:32:04.859Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

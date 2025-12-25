@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\learningservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\learningservice\\learningservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|solutionrelative:learningservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\learningservice\\models\\coursesfetchedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|solutionrelative:models\\coursesfetchedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\learningservice\\models\\lessoncompletedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|solutionrelative:models\\lessoncompletedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\learningservice\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|solutionrelative:models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\learningservice\\data\\learningdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|solutionrelative:data\\learningdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\learningservice\\messaging\\rabbitpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|solutionrelative:messaging\\rabbitpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\learningservice\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|solutionrelative:controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\learningservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\labs\\3_year\\5_semester\\backend\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\learningservice\\models\\createcourserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647B8742-E27A-417A-8F5F-D4F403BF028A}|LearningService.csproj|solutionrelative:models\\createcourserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LearningService.csproj",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\LearningService.csproj",
+              "RelativeDocumentMoniker": "LearningService.csproj",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\LearningService.csproj",
+              "RelativeToolTip": "LearningService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-23T16:27:43.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CoursesFetchedEvent.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\Models\\CoursesFetchedEvent.cs",
+              "RelativeDocumentMoniker": "Models\\CoursesFetchedEvent.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\Models\\CoursesFetchedEvent.cs",
+              "RelativeToolTip": "Models\\CoursesFetchedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:39:23.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LessonCompletedEvent.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\Models\\LessonCompletedEvent.cs",
+              "RelativeDocumentMoniker": "Models\\LessonCompletedEvent.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\Models\\LessonCompletedEvent.cs",
+              "RelativeToolTip": "Models\\LessonCompletedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T13:57:49.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-23T13:14:26.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateCourseRequest.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\Models\\CreateCourseRequest.cs",
+              "RelativeDocumentMoniker": "Models\\CreateCourseRequest.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\Models\\CreateCourseRequest.cs",
+              "RelativeToolTip": "Models\\CreateCourseRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T13:10:28.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CoursesController.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\Controllers\\CoursesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CoursesController.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\Controllers\\CoursesController.cs",
+              "RelativeToolTip": "Controllers\\CoursesController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowCEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T12:59:27.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RabbitPublisher.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\Messaging\\RabbitPublisher.cs",
+              "RelativeDocumentMoniker": "Messaging\\RabbitPublisher.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\Messaging\\RabbitPublisher.cs",
+              "RelativeToolTip": "Messaging\\RabbitPublisher.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T12:58:52.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "Models\\Course.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\Models\\Course.cs",
+              "RelativeToolTip": "Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T12:58:20.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LearningDbContext.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\Data\\LearningDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\LearningDbContext.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\Data\\LearningDbContext.cs",
+              "RelativeToolTip": "Data\\LearningDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T12:57:29.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\LearningService\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T12:56:48.21Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
